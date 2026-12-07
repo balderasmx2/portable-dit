@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ColorDecisionList xmlns="urn:ASC:CDL:v1.01">
+  <ColorDecision><ColorCorrection id="ESC28">
+    <SOPNode><Slope>0.750000 0.820000 0.950000</Slope><Offset>-0.020000 -0.010000 0.010000</Offset><Power>1.100000 1.080000 1.000000</Power></SOPNode>
+    <SatNode><Saturation>0.800000</Saturation></SatNode>
+  </ColorCorrection></ColorDecision>
+</ColorDecisionList>

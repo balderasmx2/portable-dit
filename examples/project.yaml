@@ -1,0 +1,42 @@
+# Offline DIT project config: one file per production/day.
+# Paths are relative to this file unless absolute. ~ and $VARS are expanded.
+project: "La Última Marea (ficticia)"
+code: LUM
+day: D02
+workdir: ./work          # state, dailies, LUTs, reports
+naming: "{code}_{day}_{roll}_ESC{scene}_T{take}"
+hash_format: xxh64
+# A card is only "safe to format" when every copy is verified AND the copies sit on separate disks
+# (none on the card itself). In this demo all folders share one disk, so the answer stays NO on purpose.
+require_separate_drives: true
+
+destinations:                   # first copy goes to primary; backups are copied from it after it verifies
+  - name: SHUTTLE_01
+    path: ./drives/SHUTTLE_01
+    primary: true
+  - name: SHUTTLE_02
+    path: ./drives/SHUTTLE_02
+  - name: NAS
+    path: ./drives/NAS
+
+cameras:                        # letter = first character of the roll name (A008 -> A)
+  A:
+    model: ARRI Alexa 35
+    codec: prores
+    fps: 23.976
+    resolution: 1920x1080       # the generated demo cards are 1080p for speed; set 3840x2160 for the real show (call sheet: UHD)
+    lut: luts/LUM_Show_LogC4_v2.cube
+  B:
+    model: Sony FX6
+    codec: prores               # XAVC on a real FX6; prores here because the demo clips are generated
+    fps: 23.976
+    resolution: 1920x1080
+    lut: luts/LUM_Show_SLog3_v2.cube
+
+cdl_dir: cdl                    # ESC##.cdl per scene
+delivery_dir: ./delivery  # point this at a Drive-synced folder for real handoff
+
+dailies:
+  width: 1920
+  bitrate: 10M
+  preset: medium

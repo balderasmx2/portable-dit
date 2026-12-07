@@ -1,0 +1,4 @@
+{
+  "name": "offline-dit",
+  "description": "Offline DIT for film sets on a Dell GB10: verified card offloads (xxHash + ASC MHL), metadata and dropped-frame checks, dailies with show LUT and per-scene CDL, call sheet vs shot comparison, camera report PDF and ALE/EDL/OTIO handoff to editorial. Runs locally with Perplexity Portable Computer, no cloud."
+}

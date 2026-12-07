@@ -1,0 +1,16 @@
+roll,scene,take,camera,circled,note
+A007,12,1,A,no,Falso arranque
+A007,12,2,A,yes,
+B004,12,1,B,no,
+B004,12,2,B,yes,
+A008,13,1,A,no,Avión al fondo
+A008,13,2,A,yes,
+A008,13,3,A,yes,Alternativa
+B005,13,1,B,no,
+B005,13,2,B,yes,
+A009,27,1,A,no,Toma larga
+A009,27,2,A,yes,
+B006,27,1,B,no,En mano
+B006,27,2,B,yes,En mano
+A010,28,1,A,yes,Noche simulada
+A010,28,2,A,no,Respaldo de seguridad
