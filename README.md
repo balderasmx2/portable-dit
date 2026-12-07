@@ -37,7 +37,7 @@ All inference runs locally. Footage never leaves the machine.
 
 ## Requirements
 
-- Dell Pro Precision with GB10 (target system, DGX OS / Ubuntu arm64) or any Linux/macOS machine with Python 3.10+ and ffmpeg.
+- Dell GB10 (target system, DGX OS / Ubuntu arm64) or any Linux/macOS machine with Python 3.10+ and ffmpeg.
 - Perplexity Portable Computer with a local model (PPLX 27B or Qwen 3.8 27B on GB10).
 - `tesseract-ocr` for reading slates locally (installed by `scripts/install.sh`; without it, clips are flagged for a manual slate check).
 
