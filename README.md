@@ -111,8 +111,7 @@ The tests generate cards with ffmpeg and run a whole day, including a dropped-fr
 
 ## Credits
 
-- Slate reading and call sheet vs shot ideas inspired by [Letz-AI/letzai-hybrid-filmmaker-toolkit](https://github.com/Letz-AI/letzai-hybrid-filmmaker-toolkit) (MIT). No code was copied.
-- The open-standards approach (ASC MHL, ASC CDL, OTIO) follows the direction of industry media pipelines such as Netflix's Media Production Suite. This project is not affiliated with Netflix.
+- The open-standards approach (ASC MHL, ASC CDL, OTIO) follows the direction of industry media pipelines.
 - [ascmhl](https://github.com/ascmitc/mhl), [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO), [xxHash](https://github.com/Cyan4973/xxHash), [FFmpeg](https://ffmpeg.org).
 
 ## License
